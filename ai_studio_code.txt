@@ -1,0 +1,16 @@
+# Arrays & String Manipulation in C
+
+A menu-driven C program demonstrating fundamental array operations and string manipulation algorithms.
+
+## Features
+- **Array Operations**
+  - **Sorting:** Bubble Sort (ascending order with early-exit optimization)
+  - **Searching:** Linear Search & Binary Search
+- **String Manipulation**
+  - **Reverse String:** In-place string reversal
+  - **Palindrome Check:** Case-insensitive palindrome verification
+
+## How to Compile & Run
+```bash
+gcc array_string_ops.c -o array_string_ops
+./array_string_ops
